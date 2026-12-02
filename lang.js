@@ -9,8 +9,8 @@
     "la primera versión de este modelo reportaba un 99&nbsp;% de precisión. El resultado era demasiado bueno para ser cierto, y al investigarlo resultó estar mal medido: el sistema se evaluaba con imágenes que ya había visto durante el entrenamiento. Corregida la metodología, las cifras publicadas son las reales.":
       "the first version of this model reported 99&nbsp;% accuracy. The result was too good to be true, and on investigation it turned out to be badly measured: the system was being evaluated on images it had already seen during training. With the methodology corrected, the published figures are the real ones.",
     /* ---------- index.html · premio, evaluación e impacto ---------- */
-    "Premio EETAC al mejor proyecto individual · Mecalux AI Challenge, UPC":
-      "EETAC Best Individual Project Award · Mecalux AI Challenge, UPC",
+    "Premio EETAC al mejor proyecto individual · UPC IA Challenge, en colaboración con Mecalux":
+      "EETAC Best Individual Project Award · UPC IA Challenge, in collaboration with Mecalux",
 
     "Sobre la evaluación:": "About the evaluation:",
     "Ver el análisis completo": "See the full analysis",
